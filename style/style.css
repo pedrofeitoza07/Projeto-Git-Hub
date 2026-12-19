@@ -1,4 +1,8 @@
 *{
     background-color: #0d5a49;
-    color:black
+    color:black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
 }
